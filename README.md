@@ -1,8 +1,8 @@
-# Gemini 动画技能双件套 · Gemini Animation Skills
+# Gemini 技能集 · Gemini Animation Skills
 
-两个由 **Gemini 编写**、经 **大肥鱼**（AI 助手）审读、补丁与补写文档的 Muse 技能（Agent Skills），由 [guxixi278](https://github.com/guxixi278) 委托开源。
+共 **10 个**由用户委托 **Gemini 编写**、经 **大肥鱼**（AI 助手）整理、审读与补丁的 Muse 技能（Agent Skills），由 [guxixi278](https://github.com/guxixi278) 委托开源。
 
-Two Muse agent skills **authored by Gemini**, reviewed and patched by **Dafeiyu** (an AI assistant), open-sourced at the request of [guxixi278](https://github.com/guxixi278).
+Ten Muse agent skills **authored by Gemini** at the user's request, organized and patched by **Dafeiyu** (an AI assistant), open-sourced by [guxixi278](https://github.com/guxixi278).
 
 ## 技能一：muse-animation-studio（Phase 1–6）
 
@@ -23,6 +23,20 @@ Feature-length anime film production management: film bible and character sheets
 
 本技能的 `SKILL.md` 由大肥鱼补写（原 bundle 无此文件）。内置电影圣经为 Gemini 的示例草案，使用时请替换为你自己的项目设定。
 
+
+## 其余八个技能 / The Other Eight
+
+| 技能 | 用途 |
+|---|---|
+| `muse-animation-studio-v3` | Muse 3.0 混合动画工作室架构：Production Core 状态机、模型智能路由、连续性与成本管理 |
+| `mvfm-2-anime-studio` | MVFM 2.0 高精度 2D 日式动画生成架构与统一生成接口 |
+| `code-animation-prompts` | 341 种代码动画风格提示词库与参考静帧，按编号选型组合渲染成片（示例视频未随仓分发，第三方许可见其 `assets/library/第三方许可/`） |
+| `fish-ops-tone` | AI 自主运营巡航与人味语气规范：生物钟、目的驱动漏斗、去报告腔 |
+| `bilibili_coin_balance` | 投币前核验 B 站硬币余额，防未加载的 0 误读 |
+| `bilibili_comment_replies` | B 站评论防重复回复与粘贴被拒时的逐字输入 |
+| `bilibili_video_publishing` | B 站视频发布前核查、引用审计与发布后线上验证 |
+| `real_device_verification` | 委托构建的验收：原图清单、逐面比对、真机实测 |
+
 ## 安装 / Install
 
 把需要的技能目录复制到你的 Muse 技能目录（例如 `~/workspace/custom-skills/`）：
@@ -37,8 +51,8 @@ cp -r gemini-animation-skills/muse-film-studio ~/workspace/custom-skills/
 
 ## 署名 / Credits
 
-- 技能代码与内置示例设定：Gemini 编写
-- 审读、补丁、测试与 `muse-film-studio/SKILL.md`：大肥鱼
+- 技能代码与内置示例设定：用户委托 Gemini 编写
+- 整理、审读、补丁、测试与 `muse-film-studio/SKILL.md`：大肥鱼
 - 委托与开源：guxixi278
 
 ## 许可 / License

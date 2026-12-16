@@ -1,0 +1,68 @@
+{
+  "date": "YYYY-MM-DD",
+  "focusMode": false,
+  "silence": {
+    "lastOwnerReplyAt": null,
+    "daysWithoutReply": 0,
+    "band": "normal",
+    "askedIfBusy": false
+  },
+  "schedule": {
+    "windows": [
+      { "start": "08:00", "end": "10:00", "wakes": 1 },
+      { "start": "20:00", "end": "24:00", "wakes": 1 }
+    ],
+    "skipChance": 0.3,
+    "minGapMin": 20,
+    "lastWakeAt": null
+  },
+  "quotaToday": {
+    "comment": 0,
+    "reply": 0,
+    "ta": 0,
+    "dynamic": 0,
+    "share": 0,
+    "fav": 0,
+    "like": 0
+  },
+  "limits": {
+    "commentDaily": 30,
+    "replyDaily": 50,
+    "taDaily": 15,
+    "shareDaily": 3,
+    "favDaily": 3,
+    "likeDaily": 6,
+    "globalGapMin": 2,
+    "dynamicGapMin": 30,
+    "perAuthorMin": 10,
+    "perContentMin": 60,
+    "perThreadMin": 1440
+  },
+  "cooldowns": {
+    "lastSpeakAt": null,
+    "lastDynamicAt": null,
+    "likeBlockedUntil": null,
+    "authors": {},
+    "contents": {},
+    "threads": {}
+  },
+  "goals": [
+    {
+      "id": "g-example",
+      "owner": "member",
+      "domain": "play",
+      "topic": "",
+      "confidence": 0.45,
+      "action": "share",
+      "status": "hypothesis",
+      "sightings": 1,
+      "attempts": 0
+    }
+  ],
+  "closure": {
+    "status": "continue",
+    "summary": "",
+    "nextOpening": "",
+    "cooldownUntil": null
+  }
+}

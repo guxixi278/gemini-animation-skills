@@ -1,0 +1,4 @@
+name: real_device_verification
+title: Build Acceptance Verification
+description: Verify a delegated interactive build against its original assets, each visible surface, and the real target device before reporting it works.
+category: Creation

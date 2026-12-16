@@ -1,0 +1,4 @@
+name: bilibili_video_publishing
+title: Bilibili Video Publishing
+description: Publish a Bilibili video through the browser or the app fallback and verify it on the live page before reporting it as published.
+category: Media

@@ -1,0 +1,4 @@
+name: bilibili_comment_replies
+title: Bilibili Comment Replies
+description: Reply once to each Bilibili comment, attribute Creator Center data by video identifier, and post comments when paste is refused.
+category: Communication
